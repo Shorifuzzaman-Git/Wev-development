@@ -1,0 +1,19 @@
+{
+  "name": "wev-development",
+  "version": "1.0.0",
+  "description": "Learning backend",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Shorifuzzaman-Git/Wev-development.git"
+  },
+  "author": "shuvo",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Shorifuzzaman-Git/Wev-development/issues"
+  },
+  "homepage": "https://github.com/Shorifuzzaman-Git/Wev-development#readme"
+}
