@@ -3,8 +3,10 @@
   "version": "1.0.0",
   "description": "Learning backend",
   "main": "index.js",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node backend/src/index.js",
+    "dev": "nodemon backend/src/index.js"
   },
   "repository": {
     "type": "git",
@@ -15,5 +17,11 @@
   "bugs": {
     "url": "https://github.com/Shorifuzzaman-Git/Wev-development/issues"
   },
-  "homepage": "https://github.com/Shorifuzzaman-Git/Wev-development#readme"
+  "homepage": "https://github.com/Shorifuzzaman-Git/Wev-development#readme",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.7.3",
+    "nodemon": "^3.1.14"
+  }
 }
